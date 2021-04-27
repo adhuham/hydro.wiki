@@ -1,1 +1,1 @@
-[Installation](https://github.com/adhuham/hydro/wiki/Installation)
+Next > [Installation](https://github.com/adhuham/hydro/wiki/Installation)
