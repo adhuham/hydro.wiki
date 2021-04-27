@@ -6,5 +6,5 @@
 [Grouping](https://github.com/adhuham/hydro/wiki/6.-Usage:-Grouping) —
 [Ordering](https://github.com/adhuham/hydro/wiki/7.-Usage:-Ordering) —
 [Limit](https://github.com/adhuham/hydro/wiki/8.-Usage:-Limit) —
-[Performance](https://github.com/adhuham/hydro/wiki/9.-Usage:-Performance) —
+[Performance](https://github.com/adhuham/hydro/wiki/9.-Performance) —
 [Credits](https://github.com/adhuham/hydro/wiki/10.-Credits)
