@@ -30,7 +30,7 @@ $hydro->table('post')->select('post.id as post_id', 'post.title as post_title', 
 ```
 
 ## MySQL Functions
-MySQL Functions can be used by simply enclosing them in the fields. Escaping will be turned off in fields that contains a function.
+MySQL Functions can be used by simply wrapping them around the fields. Escaping will be turned off in fields that contains a function.
 ```php
 $hydro->table('post')->select('YEAR(published_date)', 'title')->get();
 // SELECT YEAR(published_date), `title` FROM `post`
