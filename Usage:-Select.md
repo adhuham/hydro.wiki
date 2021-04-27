@@ -1,4 +1,4 @@
-## Introduction
+## Basic
 To create a select query, pass fields as arguments to `->select()` method. All fields are escaped by default (ie. backticks added)
 ```php
 $hydro->table('post')->select('id', 'title', 'content')->get();
